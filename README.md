@@ -1,0 +1,2 @@
+# Fuzzy_Inference_System_Sinyal_Investasi_Saham_Berbasis_Analisis_Teknikal
+Assignment Artificial Intelligence - Fuzzy Logic
