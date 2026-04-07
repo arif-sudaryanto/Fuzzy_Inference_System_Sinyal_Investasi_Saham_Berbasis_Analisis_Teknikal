@@ -1,5 +1,7 @@
 # Fuzzy_Inference_System_Sinyal_Investasi_Saham_Berbasis_Analisis_Teknikal
-Assignment Artificial Intelligence - Fuzzy Logic
+Assignment Artificial Intelligence (X)
+
+Name : Arif Sudaryanto NRP : 6022251007
 
 implementasi sederhana dari Fuzzy Rule-Based System untuk menghasilkan sinyal investasi saham berupa BUY, SELL, dan HOLD berdasarkan analisis teknikal. Sistem dibangun dengan mengacu pada konsep dalam paper “A Fuzzy Rule-Based System for Portfolio Selection Using Technical Analysis”, namun dalam bentuk yang lebih sederhana.
 
